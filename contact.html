@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact Khushi Ranka Nirban — Anchor & Host." />
+    <title>Contact | Khushi Ranka Nirban</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Khushi Ranka Nirban home">
+          <span class="brand-mark" aria-hidden="true">KR</span>
+          <span class="brand-text">Khushi Ranka Nirban</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          id="navToggle"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+        >
+          <span class="nav-toggle-icon" aria-hidden="true"></span>
+          <span class="nav-toggle-text">Menu</span>
+        </button>
+
+        <nav class="nav" id="primaryNav" aria-label="Primary">
+          <a class="nav-link" href="./index.html#home" data-section="home">Home</a>
+          <a class="nav-link" href="./about.html" data-page="about">About</a>
+          <a class="nav-link" href="./projects.html" data-page="projects">Projects</a>
+          <a class="nav-link" href="./contact.html" data-page="contact">Contact</a>
+        </nav>
+
+        <button class="theme-toggle" type="button" id="themeToggle">
+          <span class="theme-toggle-label">Theme</span>
+          <span class="theme-toggle-pill" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section page-hero">
+        <div class="container">
+          <div class="section-head">
+            <h1 class="page-title">Contact</h1>
+            <p class="page-subtitle">Let’s plan your event.</p>
+          </div>
+
+          <div class="contact-page-grid">
+            <form class="panel form" id="contactForm">
+              <div class="field">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" name="fullName" type="text" autocomplete="name" required />
+              </div>
+
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+
+              <div class="field">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject" required>
+                  <option value="" selected disabled>Select a subject</option>
+                  <option value="booking-enquiry">Booking Enquiry</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="availability-date">Availability Date</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Submit</button>
+              <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+            </form>
+
+            <aside class="panel contact-details" aria-label="Contact details">
+              <h2 class="about-title">Details</h2>
+
+              <div class="contact-lines">
+                <div class="contact-line">
+                  <span class="contact-k">Location</span>
+                  <span class="contact-v">RAJSAMAND, UDAIPUR, RAJASTHAN</span>
+                </div>
+                <div class="contact-line">
+                  <span class="contact-k">Email</span>
+                  <a class="contact-v" href="mailto:anchorkhushijain@gmail.com">anchorkhushijain@gmail.com</a>
+                </div>
+                <div class="contact-line">
+                  <span class="contact-k">Instagram</span>
+                  <a
+                    class="contact-v"
+                    href="https://www.instagram.com/theanchorkhushi?igsh=Z3d0d3BxODhpZTB3"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    @theanchorkhushi
+                  </a>
+                </div>
+              </div>
+
+              <div class="price-box" aria-label="Pricing">
+                <h3 class="price-title">Price</h3>
+                <p class="price-value">8000/- per event</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-name">Khushi Ranka Nirban</div>
+          <p class="footer-tagline">Anchor • Host • Brilliant in audience engagement</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a class="footer-link" href="./index.html">Home</a>
+          <a class="footer-link" href="./about.html">About</a>
+          <a class="footer-link" href="./projects.html">Projects</a>
+          <a class="footer-link" href="./contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-social" aria-label="Social links">
+          <a
+            class="footer-social-link"
+            href="https://www.instagram.com/theanchorkhushi?igsh=Z3d0d3BxODhpZTB3"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Instagram
+          </a>
+          <a class="footer-social-link" href="mailto:anchorkhushijain@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copy">© <span id="year"></span> Khushi Ranka Nirban. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+

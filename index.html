@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio of Khushi Ranka Nirban — experienced Anchor/Host." />
+    <title>Khushi Ranka Nirban | Anchor & Host</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Khushi Ranka Nirban home">
+          <span class="brand-mark" aria-hidden="true">KR</span>
+          <span class="brand-text">Khushi Ranka Nirban</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          id="navToggle"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+        >
+          <span class="nav-toggle-icon" aria-hidden="true"></span>
+          <span class="nav-toggle-text">Menu</span>
+        </button>
+
+        <nav class="nav" id="primaryNav" aria-label="Primary">
+          <a class="nav-link" href="./index.html#home" data-section="home">Home</a>
+          <a class="nav-link" href="./about.html" data-page="about">About</a>
+          <a class="nav-link" href="./projects.html" data-page="projects">Projects</a>
+          <a class="nav-link" href="./contact.html" data-page="contact">Contact</a>
+        </nav>
+
+        <button class="theme-toggle" type="button" id="themeToggle">
+          <span class="theme-toggle-label">Theme</span>
+          <span class="theme-toggle-pill" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-center">
+            <h1 class="hero-title">Hi, I'm KHUSHI an Anchor</h1>
+            <p class="hero-subtitle">aapka pariwar mera parivar</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="./projects.html">See My Work</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section hosts" id="hosts">
+        <div class="container">
+          <div class="section-head section-head--light">
+            <h2>Host</h2>
+            <p>Events Khushi can host with energy, flow, and confidence.</p>
+          </div>
+
+          <div class="host-grid">
+            <article class="host-card">
+              <div class="host-icon" aria-hidden="true">🎡</div>
+              <h3 class="host-title">Carnival / Haldi</h3>
+              <p class="host-desc">High-energy hosting with games, announcements, and crowd engagement.</p>
+            </article>
+
+            <article class="host-card">
+              <div class="host-icon" aria-hidden="true">🎧</div>
+              <h3 class="host-title">DJ Night</h3>
+              <p class="host-desc">Hype-building sets, shout-outs, and seamless transitions between acts.</p>
+            </article>
+
+            <article class="host-card">
+              <div class="host-icon" aria-hidden="true">🏢</div>
+              <h3 class="host-title">Corporate Events</h3>
+              <p class="host-desc">Professional scripts, speaker intros, and time-accurate show flow.</p>
+            </article>
+
+            <article class="host-card">
+              <div class="host-icon" aria-hidden="true">👶</div>
+              <h3 class="host-title">Baby Shower</h3>
+              <p class="host-desc">Warm hosting with fun activities, moments, and family-friendly pacing.</p>
+            </article>
+
+            <article class="host-card">
+              <div class="host-icon" aria-hidden="true">🍰</div>
+              <h3 class="host-title">Kitty Parties</h3>
+              <p class="host-desc">Light, lively hosting with games, winners, and smooth coordination.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-name">Khushi Ranka Nirban</div>
+          <p class="footer-tagline">Anchor • Host • Brilliant in audience engagement</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a class="footer-link" href="./index.html">Home</a>
+          <a class="footer-link" href="./about.html">About</a>
+          <a class="footer-link" href="./projects.html">Projects</a>
+          <a class="footer-link" href="./contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-social" aria-label="Social links">
+          <a
+            class="footer-social-link"
+            href="https://www.instagram.com/theanchorkhushi?igsh=Z3d0d3BxODhpZTB3"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Instagram
+          </a>
+          <a class="footer-social-link" href="mailto:anchorkhushijain@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copy">© <span id="year"></span> Khushi Ranka Nirban. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
